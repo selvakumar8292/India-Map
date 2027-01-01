@@ -1,0 +1,13 @@
+{$ATLAS_DOMAIN:localhost} {
+ root * /srv
+ encode gzip zstd
+ header {
+  X-Content-Type-Options nosniff
+  Referrer-Policy strict-origin-when-cross-origin
+  X-Frame-Options DENY
+  Permissions-Policy "camera=(), microphone=(), geolocation=()"
+ }
+ @private path /server.py /validate.py /compose.yaml /Caddyfile /tests/* /TEST-REPORT.md
+ respond @private 404
+ file_server
+}

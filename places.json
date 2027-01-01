@@ -1,0 +1,2875 @@
+[
+  {
+    "id": 1,
+    "name": "New Delhi",
+    "state": "Delhi",
+    "category": "City",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "note": "India's national capital; the imperial city designed in the early twentieth century became the seat of the independent republic."
+  },
+  {
+    "id": 2,
+    "name": "Mumbai",
+    "state": "Maharashtra",
+    "category": "City",
+    "lat": 19.076,
+    "lon": 72.878,
+    "note": "A historic port shaped by maritime trade and colonial expansion; now a major financial and film centre."
+  },
+  {
+    "id": 3,
+    "name": "Kolkata",
+    "state": "West Bengal",
+    "category": "City",
+    "lat": 22.573,
+    "lon": 88.364,
+    "note": "A former capital of British India and an important centre of the Bengal Renaissance, literature and commerce."
+  },
+  {
+    "id": 4,
+    "name": "Chennai",
+    "state": "Tamil Nadu",
+    "category": "City",
+    "lat": 13.083,
+    "lon": 80.271,
+    "note": "A Coromandel Coast port that grew around Fort St George; important for Tamil culture, industry and classical music."
+  },
+  {
+    "id": 5,
+    "name": "Bengaluru",
+    "state": "Karnataka",
+    "category": "City",
+    "lat": 12.972,
+    "lon": 77.595,
+    "note": "Founded as a fortified town by Kempe Gowda in the sixteenth century; now a major technology and research hub."
+  },
+  {
+    "id": 6,
+    "name": "Hyderabad",
+    "state": "Telangana",
+    "category": "City",
+    "lat": 17.385,
+    "lon": 78.487,
+    "note": "Founded in 1591 by Muhammad Quli Qutb Shah; its Deccan culture reflects Persian, Telugu and other traditions."
+  },
+  {
+    "id": 7,
+    "name": "Amaravati",
+    "state": "Andhra Pradesh",
+    "category": "City",
+    "lat": 16.54,
+    "lon": 80.36,
+    "note": "The planned capital area lies along the Krishna River near an ancient Buddhist centre; distinct from the historic stupa site."
+  },
+  {
+    "id": 8,
+    "name": "Itanagar",
+    "state": "Arunachal Pradesh",
+    "category": "City",
+    "lat": 27.084,
+    "lon": 93.606,
+    "note": "Capital of Arunachal Pradesh, named for the brick fort Ita Fort; a gateway to the eastern Himalayan region."
+  },
+  {
+    "id": 9,
+    "name": "Dispur",
+    "state": "Assam",
+    "category": "City",
+    "lat": 26.14,
+    "lon": 91.79,
+    "note": "Assam's capital within Guwahati; administrative centre of the Brahmaputra valley state."
+  },
+  {
+    "id": 10,
+    "name": "Patna",
+    "state": "Bihar",
+    "category": "City",
+    "lat": 25.594,
+    "lon": 85.138,
+    "note": "Ancient Pataliputra was a major imperial capital of the Maurya and Gupta periods; the modern city sits on the Ganga."
+  },
+  {
+    "id": 11,
+    "name": "Raipur",
+    "state": "Chhattisgarh",
+    "category": "City",
+    "lat": 21.251,
+    "lon": 81.63,
+    "note": "Capital of Chhattisgarh and a commercial centre of the rice-growing plains and mineral-rich region."
+  },
+  {
+    "id": 12,
+    "name": "Panaji",
+    "state": "Goa",
+    "category": "City",
+    "lat": 15.49,
+    "lon": 73.83,
+    "note": "Goa's capital on the Mandovi River; its neighbourhoods reflect centuries of Portuguese and local cultural exchange."
+  },
+  {
+    "id": 13,
+    "name": "Gandhinagar",
+    "state": "Gujarat",
+    "category": "City",
+    "lat": 23.215,
+    "lon": 72.636,
+    "note": "A planned capital developed after Gujarat became a separate state in 1960; named for Mahatma Gandhi."
+  },
+  {
+    "id": 14,
+    "name": "Chandigarh",
+    "state": "Chandigarh",
+    "category": "City",
+    "lat": 30.733,
+    "lon": 76.779,
+    "note": "A planned post-independence city associated with Le Corbusier; serves as capital of Punjab and Haryana."
+  },
+  {
+    "id": 15,
+    "name": "Shimla",
+    "state": "Himachal Pradesh",
+    "category": "City",
+    "lat": 31.104,
+    "lon": 77.174,
+    "note": "Former summer capital of British India; its hill architecture and railway reflect colonial-era Himalayan settlement."
+  },
+  {
+    "id": 16,
+    "name": "Ranchi",
+    "state": "Jharkhand",
+    "category": "City",
+    "lat": 23.344,
+    "lon": 85.31,
+    "note": "Capital on the Chota Nagpur Plateau, near waterfalls and mineral belts; a centre of diverse Adivasi cultures."
+  },
+  {
+    "id": 17,
+    "name": "Thiruvananthapuram",
+    "state": "Kerala",
+    "category": "City",
+    "lat": 8.524,
+    "lon": 76.937,
+    "note": "Former Travancore royal centre; now Kerala's capital and home to major scientific and cultural institutions."
+  },
+  {
+    "id": 18,
+    "name": "Bhopal",
+    "state": "Madhya Pradesh",
+    "category": "City",
+    "lat": 23.259,
+    "lon": 77.413,
+    "note": "A city of lakes shaped by its princely history, including a notable succession of women rulers in the nineteenth and early twentieth centuries."
+  },
+  {
+    "id": 19,
+    "name": "Imphal",
+    "state": "Manipur",
+    "category": "City",
+    "lat": 24.817,
+    "lon": 93.936,
+    "note": "Capital of Manipur in a central valley; associated with Meitei court culture and the Second World War's Battle of Imphal."
+  },
+  {
+    "id": 20,
+    "name": "Shillong",
+    "state": "Meghalaya",
+    "category": "City",
+    "lat": 25.578,
+    "lon": 91.893,
+    "note": "Capital in the Khasi Hills; a historic hill station and centre of music, education and regional culture."
+  },
+  {
+    "id": 21,
+    "name": "Aizawl",
+    "state": "Mizoram",
+    "category": "City",
+    "lat": 23.727,
+    "lon": 92.717,
+    "note": "Mizoram's capital follows steep ridges; its urban form reflects the mountainous terrain and Mizo social life."
+  },
+  {
+    "id": 22,
+    "name": "Kohima",
+    "state": "Nagaland",
+    "category": "City",
+    "lat": 25.675,
+    "lon": 94.108,
+    "note": "Nagaland's capital is associated with Angami heritage and a major 1944 battle of the Second World War."
+  },
+  {
+    "id": 23,
+    "name": "Bhubaneswar",
+    "state": "Odisha",
+    "category": "City",
+    "lat": 20.296,
+    "lon": 85.824,
+    "note": "Odisha's capital combines a planned modern city with a landscape of historic Kalinga-style temples."
+  },
+  {
+    "id": 24,
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "category": "City",
+    "lat": 26.912,
+    "lon": 75.787,
+    "note": "Founded in 1727 by Sawai Jai Singh II; its planned walled city illustrates early modern urban design and craft traditions.",
+    "unesco": {
+      "property": "Jaipur City, Rajasthan",
+      "year": "2019"
+    }
+  },
+  {
+    "id": 25,
+    "name": "Gangtok",
+    "state": "Sikkim",
+    "category": "City",
+    "lat": 27.331,
+    "lon": 88.613,
+    "note": "Sikkim's capital grew as a Himalayan political and Buddhist cultural centre; overlooks the Teesta basin."
+  },
+  {
+    "id": 26,
+    "name": "Agartala",
+    "state": "Tripura",
+    "category": "City",
+    "lat": 23.831,
+    "lon": 91.286,
+    "note": "Tripura's capital is associated with the Manikya dynasty and the architectural heritage of its former royal court."
+  },
+  {
+    "id": 27,
+    "name": "Lucknow",
+    "state": "Uttar Pradesh",
+    "category": "City",
+    "lat": 26.847,
+    "lon": 80.947,
+    "note": "Former capital of Awadh; known for Nawabi architecture, Urdu literary culture, cuisine and the events of 1857."
+  },
+  {
+    "id": 28,
+    "name": "Dehradun",
+    "state": "Uttarakhand",
+    "category": "City",
+    "lat": 30.316,
+    "lon": 78.032,
+    "note": "Located in the Doon Valley between Himalayan foothills; known for forestry, education and research institutions."
+  },
+  {
+    "id": 29,
+    "name": "Sri Vijaya Puram (Port Blair)",
+    "state": "Andaman and Nicobar Islands",
+    "category": "City",
+    "lat": 11.624,
+    "lon": 92.726,
+    "note": "Administrative centre of the island territory; its harbour and Cellular Jail recall colonial penal history and the independence movement."
+  },
+  {
+    "id": 30,
+    "name": "Silvassa",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "category": "City",
+    "lat": 20.276,
+    "lon": 73.008,
+    "note": "An administrative and industrial town in Dadra and Nagar Haveli, whose history includes Portuguese rule and liberation in 1954."
+  },
+  {
+    "id": 31,
+    "name": "Daman",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "category": "City",
+    "lat": 20.397,
+    "lon": 72.833,
+    "note": "A coastal settlement with Portuguese-era fortifications at the Daman Ganga estuary; administrative capital of the merged union territory."
+  },
+  {
+    "id": 32,
+    "name": "Srinagar",
+    "state": "Jammu and Kashmir",
+    "category": "City",
+    "lat": 34.083,
+    "lon": 74.797,
+    "note": "A historic Kashmir Valley city on the Jhelum; known for gardens, crafts, houseboats and centuries of trade."
+  },
+  {
+    "id": 33,
+    "name": "Jammu",
+    "state": "Jammu and Kashmir",
+    "category": "City",
+    "lat": 32.726,
+    "lon": 74.857,
+    "note": "A historic Dogra political centre on the Tawi River; a gateway between the plains and the Himalayan foothills."
+  },
+  {
+    "id": 34,
+    "name": "Leh",
+    "state": "Ladakh",
+    "category": "City",
+    "lat": 34.152,
+    "lon": 77.577,
+    "note": "A former Himalayan caravan trading centre with a royal palace and Buddhist monasteries in the Indus valley."
+  },
+  {
+    "id": 35,
+    "name": "Kavaratti",
+    "state": "Lakshadweep",
+    "category": "City",
+    "lat": 10.566,
+    "lon": 72.642,
+    "note": "Capital of Lakshadweep on a coral atoll; the lagoon supports fishing and a distinctive island ecosystem."
+  },
+  {
+    "id": 36,
+    "name": "Puducherry",
+    "state": "Puducherry",
+    "category": "City",
+    "lat": 11.941,
+    "lon": 79.808,
+    "note": "A former French colonial settlement with Tamil and French architectural traditions; joined India de facto in 1954."
+  },
+  {
+    "id": 37,
+    "name": "Kurukshetra",
+    "state": "Haryana",
+    "category": "Heritage",
+    "lat": 29.969,
+    "lon": 76.878,
+    "note": "A pilgrimage and cultural landscape associated with the Mahabharata and the Bhagavad Gita; traditions are distinct from archaeological dating."
+  },
+  {
+    "id": 38,
+    "name": "Amritsar",
+    "state": "Punjab",
+    "category": "City",
+    "lat": 31.634,
+    "lon": 74.872,
+    "note": "Founded in the Sikh Guru period; a religious and commercial centre shaped by the Golden Temple and Partition history."
+  },
+  {
+    "id": 39,
+    "name": "Taj Mahal",
+    "state": "Uttar Pradesh",
+    "category": "Heritage",
+    "lat": 27.175,
+    "lon": 78.042,
+    "note": "Shah Jahan commissioned this seventeenth-century marble mausoleum for Mumtaz Mahal; a landmark of Mughal architecture.",
+    "unesco": {
+      "property": "Taj Mahal",
+      "year": "1983"
+    }
+  },
+  {
+    "id": 40,
+    "name": "Agra Fort",
+    "state": "Uttar Pradesh",
+    "category": "Heritage",
+    "lat": 27.179,
+    "lon": 78.021,
+    "note": "A major Mughal imperial fortress, rebuilt under Akbar from the sixteenth century; contains palaces and audience halls.",
+    "unesco": {
+      "property": "Agra Fort",
+      "year": "1983"
+    }
+  },
+  {
+    "id": 41,
+    "name": "Fatehpur Sikri",
+    "state": "Uttar Pradesh",
+    "category": "Heritage",
+    "lat": 27.095,
+    "lon": 77.665,
+    "note": "Akbar's planned imperial capital from the late sixteenth century illustrates Mughal architecture and court life.",
+    "unesco": {
+      "property": "Fatehpur Sikri",
+      "year": "1986"
+    }
+  },
+  {
+    "id": 42,
+    "name": "Qutb Minar",
+    "state": "Delhi",
+    "category": "Heritage",
+    "lat": 28.524,
+    "lon": 77.185,
+    "note": "The minaret and surrounding monuments document early Delhi Sultanate architecture and reused architectural elements.",
+    "unesco": {
+      "property": "Qutb Minar and its Monuments",
+      "year": "1993"
+    }
+  },
+  {
+    "id": 43,
+    "name": "Red Fort",
+    "state": "Delhi",
+    "category": "Heritage",
+    "lat": 28.656,
+    "lon": 77.241,
+    "note": "Shah Jahan's seventeenth-century palace-fort became a symbol of Indian independence; national flag ceremonies are held here.",
+    "unesco": {
+      "property": "Red Fort Complex",
+      "year": "2007"
+    }
+  },
+  {
+    "id": 44,
+    "name": "Humayun's Tomb",
+    "state": "Delhi",
+    "category": "Heritage",
+    "lat": 28.593,
+    "lon": 77.25,
+    "note": "A sixteenth-century garden tomb that helped establish the Mughal monumental architectural tradition.",
+    "unesco": {
+      "property": "Humayun's Tomb, Delhi",
+      "year": "1993"
+    }
+  },
+  {
+    "id": 45,
+    "name": "Sanchi Stupa",
+    "state": "Madhya Pradesh",
+    "category": "Heritage",
+    "lat": 23.479,
+    "lon": 77.739,
+    "note": "Buddhist monuments with origins in the Mauryan era; later gateways depict narratives and symbols of Buddhist teaching.",
+    "unesco": {
+      "property": "Buddhist Monuments at Sanchi",
+      "year": "1989"
+    }
+  },
+  {
+    "id": 46,
+    "name": "Bhimbetka Rock Shelters",
+    "state": "Madhya Pradesh",
+    "category": "Heritage",
+    "lat": 22.939,
+    "lon": 77.613,
+    "note": "Rock shelters preserve evidence of long human occupation and prehistoric and later paintings.",
+    "unesco": {
+      "property": "Rock Shelters of Bhimbetka",
+      "year": "2003"
+    }
+  },
+  {
+    "id": 47,
+    "name": "Khajuraho",
+    "state": "Madhya Pradesh",
+    "category": "Heritage",
+    "lat": 24.852,
+    "lon": 79.922,
+    "note": "Chandella-era temples of roughly the tenth and eleventh centuries are renowned for sculptural programmes and Nagara architecture.",
+    "unesco": {
+      "property": "Khajuraho Group of Monuments",
+      "year": "1986"
+    }
+  },
+  {
+    "id": 48,
+    "name": "Ajanta Caves",
+    "state": "Maharashtra",
+    "category": "Heritage",
+    "lat": 20.552,
+    "lon": 75.703,
+    "note": "Buddhist rock-cut monasteries and prayer halls preserve paintings from ancient and early medieval India.",
+    "unesco": {
+      "property": "Ajanta Caves",
+      "year": "1983"
+    }
+  },
+  {
+    "id": 49,
+    "name": "Ellora Caves",
+    "state": "Maharashtra",
+    "category": "Heritage",
+    "lat": 20.026,
+    "lon": 75.179,
+    "note": "Buddhist, Hindu and Jain excavations span several centuries; the Kailasa temple is a major monolithic achievement.",
+    "unesco": {
+      "property": "Ellora Caves",
+      "year": "1983"
+    }
+  },
+  {
+    "id": 50,
+    "name": "Elephanta Caves",
+    "state": "Maharashtra",
+    "category": "Heritage",
+    "lat": 18.963,
+    "lon": 72.931,
+    "note": "Rock-cut shrines on an island in Mumbai Harbour contain major Shaiva sculptures, including the celebrated three-faced image.",
+    "unesco": {
+      "property": "Elephanta Caves",
+      "year": "1987"
+    }
+  },
+  {
+    "id": 51,
+    "name": "Chhatrapati Shivaji Maharaj Terminus",
+    "state": "Maharashtra",
+    "category": "Heritage",
+    "lat": 18.94,
+    "lon": 72.835,
+    "note": "A nineteenth-century railway terminus combining Victorian Gothic and Indian architectural elements; a monument to railway history.",
+    "unesco": {
+      "property": "Chhatrapati Shivaji Terminus",
+      "year": "2004"
+    }
+  },
+  {
+    "id": 52,
+    "name": "Raigad Fort",
+    "state": "Maharashtra",
+    "category": "Heritage",
+    "lat": 18.234,
+    "lon": 73.446,
+    "note": "Hill fort where Shivaji was crowned in 1674; an important centre of Maratha state formation and military geography.",
+    "unesco": {
+      "property": "Maratha Military Landscapes of India",
+      "year": "2025"
+    }
+  },
+  {
+    "id": 53,
+    "name": "Hampi",
+    "state": "Karnataka",
+    "category": "Heritage",
+    "lat": 15.335,
+    "lon": 76.46,
+    "note": "Remains of the Vijayanagara imperial capital document South Indian commerce, temples and urban life in the fourteenth to sixteenth centuries.",
+    "unesco": {
+      "property": "Group of Monuments at Hampi",
+      "year": "1986"
+    }
+  },
+  {
+    "id": 54,
+    "name": "Pattadakal",
+    "state": "Karnataka",
+    "category": "Heritage",
+    "lat": 15.948,
+    "lon": 75.816,
+    "note": "Early Chalukya temple complex combining northern and southern architectural traditions during the seventh and eighth centuries.",
+    "unesco": {
+      "property": "Group of Monuments at Pattadakal",
+      "year": "1987"
+    }
+  },
+  {
+    "id": 55,
+    "name": "Belur",
+    "state": "Karnataka",
+    "category": "Heritage",
+    "lat": 13.163,
+    "lon": 75.863,
+    "note": "The Chennakeshava Temple, commissioned in the twelfth century, is a major example of Hoysala stone carving.",
+    "unesco": {
+      "property": "Sacred Ensembles of the Hoysalas",
+      "year": "2023"
+    }
+  },
+  {
+    "id": 56,
+    "name": "Halebidu",
+    "state": "Karnataka",
+    "category": "Heritage",
+    "lat": 13.213,
+    "lon": 75.991,
+    "note": "A former Hoysala capital with richly sculpted temples recording medieval artistic and religious traditions.",
+    "unesco": {
+      "property": "Sacred Ensembles of the Hoysalas",
+      "year": "2023"
+    }
+  },
+  {
+    "id": 57,
+    "name": "Somanathapura",
+    "state": "Karnataka",
+    "category": "Heritage",
+    "lat": 12.277,
+    "lon": 76.882,
+    "note": "The thirteenth-century Keshava Temple illustrates Hoysala star-shaped planning and detailed stone sculpture.",
+    "unesco": {
+      "property": "Sacred Ensembles of the Hoysalas",
+      "year": "2023"
+    }
+  },
+  {
+    "id": 58,
+    "name": "Badami Caves",
+    "state": "Karnataka",
+    "category": "Heritage",
+    "lat": 15.917,
+    "lon": 75.686,
+    "note": "Early Chalukya rock-cut shrines contain Hindu and Jain sculptures; the setting reveals adaptation to sandstone cliffs."
+  },
+  {
+    "id": 59,
+    "name": "Mysuru Palace",
+    "state": "Karnataka",
+    "category": "Heritage",
+    "lat": 12.305,
+    "lon": 76.655,
+    "note": "The current palace, completed in the early twentieth century, reflects the Wadiyar dynasty and Indo-Saracenic architecture."
+  },
+  {
+    "id": 60,
+    "name": "Mahabalipuram",
+    "state": "Tamil Nadu",
+    "category": "Heritage",
+    "lat": 12.617,
+    "lon": 80.193,
+    "note": "Pallava-era rock-cut monuments, reliefs and structural temples illuminate maritime trade and early medieval architecture.",
+    "unesco": {
+      "property": "Group of Monuments at Mahabalipuram",
+      "year": "1984"
+    }
+  },
+  {
+    "id": 61,
+    "name": "Brihadisvara Temple",
+    "state": "Tamil Nadu",
+    "category": "Heritage",
+    "lat": 10.782,
+    "lon": 79.132,
+    "note": "Built under Rajaraja I around 1010 CE, this Chola temple demonstrates monumental engineering and royal patronage.",
+    "unesco": {
+      "property": "Great Living Chola Temples",
+      "year": "1987 / 2004"
+    }
+  },
+  {
+    "id": 62,
+    "name": "Gangaikonda Cholapuram",
+    "state": "Tamil Nadu",
+    "category": "Heritage",
+    "lat": 11.206,
+    "lon": 79.449,
+    "note": "Rajendra I founded a new Chola capital in the eleventh century; its temple embodies imperial architecture.",
+    "unesco": {
+      "property": "Great Living Chola Temples",
+      "year": "1987 / 2004"
+    }
+  },
+  {
+    "id": 63,
+    "name": "Airavatesvara Temple",
+    "state": "Tamil Nadu",
+    "category": "Heritage",
+    "lat": 10.948,
+    "lon": 79.356,
+    "note": "A twelfth-century Chola temple at Darasuram noted for detailed reliefs and a chariot-like stone structure.",
+    "unesco": {
+      "property": "Great Living Chola Temples",
+      "year": "1987 / 2004"
+    }
+  },
+  {
+    "id": 64,
+    "name": "Meenakshi Temple",
+    "state": "Tamil Nadu",
+    "category": "Heritage",
+    "lat": 9.92,
+    "lon": 78.119,
+    "note": "Madurai's major temple complex has medieval roots and substantial Nayaka-period rebuilding; anchors the city's ritual geography."
+  },
+  {
+    "id": 65,
+    "name": "Konark Sun Temple",
+    "state": "Odisha",
+    "category": "Heritage",
+    "lat": 19.888,
+    "lon": 86.094,
+    "note": "A thirteenth-century Eastern Ganga monument conceived as the sun god's stone chariot, with elaborate sculpted wheels.",
+    "unesco": {
+      "property": "Sun Temple, Konarak",
+      "year": "1984"
+    }
+  },
+  {
+    "id": 66,
+    "name": "Jagannath Temple, Puri",
+    "state": "Odisha",
+    "category": "Heritage",
+    "lat": 19.805,
+    "lon": 85.818,
+    "note": "A major pilgrimage centre with a temple largely dating to the medieval Eastern Ganga period; famous for the annual Rath Yatra."
+  },
+  {
+    "id": 67,
+    "name": "Bodh Gaya",
+    "state": "Bihar",
+    "category": "Heritage",
+    "lat": 24.696,
+    "lon": 84.991,
+    "note": "The Mahabodhi Temple marks the traditional location of the Buddha's enlightenment; a global pilgrimage centre.",
+    "unesco": {
+      "property": "Mahabodhi Temple Complex at Bodh Gaya",
+      "year": "2002"
+    }
+  },
+  {
+    "id": 68,
+    "name": "Nalanda Mahavihara",
+    "state": "Bihar",
+    "category": "Heritage",
+    "lat": 25.136,
+    "lon": 85.443,
+    "note": "An ancient Buddhist monastic university that flourished for centuries, linking scholars across Asia.",
+    "unesco": {
+      "property": "Nalanda Mahavihara",
+      "year": "2016"
+    }
+  },
+  {
+    "id": 69,
+    "name": "Vikramashila",
+    "state": "Bihar",
+    "category": "Heritage",
+    "lat": 25.325,
+    "lon": 87.285,
+    "note": "A Pala-era Buddhist monastic learning centre, important to the history of intellectual exchange with Tibet."
+  },
+  {
+    "id": 70,
+    "name": "Rani ki Vav",
+    "state": "Gujarat",
+    "category": "Heritage",
+    "lat": 23.858,
+    "lon": 72.102,
+    "note": "An eleventh-century stepwell at Patan combines water management with highly developed sculptural design.",
+    "unesco": {
+      "property": "Rani-ki-Vav",
+      "year": "2014"
+    }
+  },
+  {
+    "id": 71,
+    "name": "Dholavira",
+    "state": "Gujarat",
+    "category": "Heritage",
+    "lat": 23.888,
+    "lon": 70.214,
+    "note": "A Harappan city in Kutch with planned streets, reservoirs and evidence of sophisticated water management.",
+    "unesco": {
+      "property": "Dholavira: a Harappan City",
+      "year": "2021"
+    }
+  },
+  {
+    "id": 72,
+    "name": "Lothal",
+    "state": "Gujarat",
+    "category": "Heritage",
+    "lat": 22.522,
+    "lon": 72.249,
+    "note": "A Harappan settlement known for craft production and trade; the interpretation of its large basin as a dockyard is debated."
+  },
+  {
+    "id": 73,
+    "name": "Champaner-Pavagadh",
+    "state": "Gujarat",
+    "category": "Heritage",
+    "lat": 22.486,
+    "lon": 73.537,
+    "note": "A fortified archaeological landscape with medieval urban remains, mosques, temples and water systems.",
+    "unesco": {
+      "property": "Champaner-Pavagadh Archaeological Park",
+      "year": "2004"
+    }
+  },
+  {
+    "id": 74,
+    "name": "Sabarmati Ashram",
+    "state": "Gujarat",
+    "category": "Heritage",
+    "lat": 23.06,
+    "lon": 72.58,
+    "note": "Gandhi lived here from 1917 to 1930; the site is associated with the Salt March and nonviolent resistance."
+  },
+  {
+    "id": 75,
+    "name": "Jantar Mantar, Jaipur",
+    "state": "Rajasthan",
+    "category": "Heritage",
+    "lat": 26.924,
+    "lon": 75.825,
+    "note": "Eighteenth-century masonry instruments built for astronomical observation under Sawai Jai Singh II.",
+    "unesco": {
+      "property": "Jantar Mantar, Jaipur",
+      "year": "2010"
+    }
+  },
+  {
+    "id": 76,
+    "name": "Chittorgarh Fort",
+    "state": "Rajasthan",
+    "category": "Heritage",
+    "lat": 24.889,
+    "lon": 74.646,
+    "note": "A major hill fort associated with Mewar's political history, Rajput traditions and monumental architecture.",
+    "unesco": {
+      "property": "Hill Forts of Rajasthan",
+      "year": "2013"
+    }
+  },
+  {
+    "id": 77,
+    "name": "Jaisalmer Fort",
+    "state": "Rajasthan",
+    "category": "Heritage",
+    "lat": 26.913,
+    "lon": 70.912,
+    "note": "A living sandstone fort founded in the twelfth century; grew along desert caravan trading routes.",
+    "unesco": {
+      "property": "Hill Forts of Rajasthan",
+      "year": "2013"
+    }
+  },
+  {
+    "id": 78,
+    "name": "Amber Fort",
+    "state": "Rajasthan",
+    "category": "Heritage",
+    "lat": 26.985,
+    "lon": 75.851,
+    "note": "A palace-fort near Jaipur with Rajput and Mughal architectural influences, expanded under successive rulers.",
+    "unesco": {
+      "property": "Hill Forts of Rajasthan",
+      "year": "2013"
+    }
+  },
+  {
+    "id": 79,
+    "name": "Golden Temple",
+    "state": "Punjab",
+    "category": "Heritage",
+    "lat": 31.62,
+    "lon": 74.877,
+    "note": "Harmandir Sahib is a central Sikh place of worship; the langar exemplifies service and shared community meals."
+  },
+  {
+    "id": 80,
+    "name": "Jallianwala Bagh",
+    "state": "Punjab",
+    "category": "Heritage",
+    "lat": 31.62,
+    "lon": 74.88,
+    "note": "Memorial to the 1919 massacre of civilians by British troops, a turning point in the independence movement."
+  },
+  {
+    "id": 81,
+    "name": "Cellular Jail",
+    "state": "Andaman and Nicobar Islands",
+    "category": "Heritage",
+    "lat": 11.674,
+    "lon": 92.748,
+    "note": "Colonial prison built in the late nineteenth and early twentieth centuries; commemorates political prisoners and anti-colonial resistance."
+  },
+  {
+    "id": 82,
+    "name": "Old Goa Churches",
+    "state": "Goa",
+    "category": "Heritage",
+    "lat": 15.5,
+    "lon": 73.911,
+    "note": "Churches and convents reflect Portuguese colonial rule, missionary activity and local artistic exchange.",
+    "unesco": {
+      "property": "Churches and Convents of Goa",
+      "year": "1986"
+    }
+  },
+  {
+    "id": 83,
+    "name": "Charminar",
+    "state": "Telangana",
+    "category": "Heritage",
+    "lat": 17.361,
+    "lon": 78.474,
+    "note": "Built in 1591 at the founding of Hyderabad; a landmark of Qutb Shahi urban and architectural history."
+  },
+  {
+    "id": 84,
+    "name": "Golconda Fort",
+    "state": "Telangana",
+    "category": "Heritage",
+    "lat": 17.383,
+    "lon": 78.401,
+    "note": "A fortified Deccan capital associated with the Qutb Shahi dynasty and the historic diamond trade."
+  },
+  {
+    "id": 85,
+    "name": "Ramappa Temple",
+    "state": "Telangana",
+    "category": "Heritage",
+    "lat": 18.259,
+    "lon": 79.943,
+    "note": "A thirteenth-century Kakatiya temple noted for its sculptural detail, engineering and lightweight roof bricks.",
+    "unesco": {
+      "property": "Kakatiya Rudreshwara Temple",
+      "year": "2021"
+    }
+  },
+  {
+    "id": 86,
+    "name": "Amaravati Stupa",
+    "state": "Andhra Pradesh",
+    "category": "Heritage",
+    "lat": 16.575,
+    "lon": 80.357,
+    "note": "An ancient Buddhist monument whose sculptural school influenced Buddhist art across South and Southeast Asia."
+  },
+  {
+    "id": 87,
+    "name": "Lepakshi",
+    "state": "Andhra Pradesh",
+    "category": "Heritage",
+    "lat": 13.803,
+    "lon": 77.608,
+    "note": "The sixteenth-century Veerabhadra Temple preserves Vijayanagara paintings, pillars and sculptural traditions."
+  },
+  {
+    "id": 88,
+    "name": "Tawang Monastery",
+    "state": "Arunachal Pradesh",
+    "category": "Heritage",
+    "lat": 27.587,
+    "lon": 91.859,
+    "note": "Founded in the seventeenth century, this Gelug Buddhist monastery is an important Himalayan religious institution."
+  },
+  {
+    "id": 89,
+    "name": "Sivasagar",
+    "state": "Assam",
+    "category": "Heritage",
+    "lat": 26.984,
+    "lon": 94.638,
+    "note": "Former Ahom capital region with royal tanks, temples and monuments documenting centuries of Assam history."
+  },
+  {
+    "id": 90,
+    "name": "Charaideo Moidams",
+    "state": "Assam",
+    "category": "Heritage",
+    "lat": 26.938,
+    "lon": 94.851,
+    "note": "Burial mounds of Ahom royalty preserve a distinctive funerary landscape and traditions of the Tai-Ahom dynasty.",
+    "unesco": {
+      "property": "Moidams – Mound-Burial System of the Ahom Dynasty",
+      "year": "2024"
+    }
+  },
+  {
+    "id": 91,
+    "name": "Ujjayanta Palace",
+    "state": "Tripura",
+    "category": "Heritage",
+    "lat": 23.837,
+    "lon": 91.282,
+    "note": "Early twentieth-century Manikya royal palace; now a museum interpreting Tripura's history and cultures."
+  },
+  {
+    "id": 92,
+    "name": "Kangla Fort",
+    "state": "Manipur",
+    "category": "Heritage",
+    "lat": 24.807,
+    "lon": 93.944,
+    "note": "Historic centre of Manipur's royal power and ritual life, with archaeological and architectural remains."
+  },
+  {
+    "id": 93,
+    "name": "Kohima War Cemetery",
+    "state": "Nagaland",
+    "category": "Heritage",
+    "lat": 25.671,
+    "lon": 94.109,
+    "note": "A memorial to the 1944 battle in which Allied and Japanese forces fought in the Naga Hills."
+  },
+  {
+    "id": 94,
+    "name": "Unakoti",
+    "state": "Tripura",
+    "category": "Heritage",
+    "lat": 24.318,
+    "lon": 92.066,
+    "note": "A hillside with monumental rock-cut images associated with Shaiva traditions; precise dates remain debated."
+  },
+  {
+    "id": 95,
+    "name": "Martand Sun Temple",
+    "state": "Jammu and Kashmir",
+    "category": "Heritage",
+    "lat": 33.745,
+    "lon": 75.22,
+    "note": "Ruins of an early medieval Kashmir temple associated with the Karkota dynasty; illustrates regional temple architecture."
+  },
+  {
+    "id": 96,
+    "name": "Alchi Monastery",
+    "state": "Ladakh",
+    "category": "Heritage",
+    "lat": 34.224,
+    "lon": 77.176,
+    "note": "A Himalayan Buddhist complex with early medieval paintings reflecting artistic exchange across regions."
+  },
+  {
+    "id": 97,
+    "name": "Diu Fort",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "category": "Heritage",
+    "lat": 20.715,
+    "lon": 70.994,
+    "note": "Portuguese coastal fortifications dating from the sixteenth century reflect maritime rivalry in the Arabian Sea."
+  },
+  {
+    "id": 98,
+    "name": "Auroville",
+    "state": "Tamil Nadu",
+    "category": "Heritage",
+    "lat": 12.006,
+    "lon": 79.81,
+    "note": "An experimental international township founded in 1968, inspired by Mirra Alfassa and Sri Aurobindo's philosophy."
+  },
+  {
+    "id": 99,
+    "name": "French Quarter, Puducherry",
+    "state": "Puducherry",
+    "category": "Heritage",
+    "lat": 11.934,
+    "lon": 79.835,
+    "note": "A historic urban quarter reflecting French colonial planning alongside Tamil cultural traditions."
+  },
+  {
+    "id": 100,
+    "name": "Capitol Complex",
+    "state": "Chandigarh",
+    "category": "Heritage",
+    "lat": 30.757,
+    "lon": 76.807,
+    "note": "A post-independence modernist government complex designed by Le Corbusier; an example of twentieth-century architecture.",
+    "unesco": {
+      "property": "Architectural Work of Le Corbusier",
+      "year": "2016"
+    }
+  },
+  {
+    "id": 101,
+    "name": "Sirpur",
+    "state": "Chhattisgarh",
+    "category": "Heritage",
+    "lat": 21.343,
+    "lon": 82.187,
+    "note": "Archaeological remains of an early medieval centre of Buddhist, Hindu and Jain traditions on the Mahanadi."
+  },
+  {
+    "id": 102,
+    "name": "Bastar Dussehra, Jagdalpur",
+    "state": "Chhattisgarh",
+    "category": "Heritage",
+    "lat": 19.074,
+    "lon": 82.008,
+    "note": "A long-running festival associated with the Danteshwari deity and diverse communities of Bastar; differs from many other Dussehra traditions."
+  },
+  {
+    "id": 103,
+    "name": "Jagannath Temple, Ranchi",
+    "state": "Jharkhand",
+    "category": "Heritage",
+    "lat": 23.316,
+    "lon": 85.287,
+    "note": "A hilltop temple founded in the late seventeenth century, associated with regional devotional traditions."
+  },
+  {
+    "id": 104,
+    "name": "Ganga (Varanasi reach)",
+    "state": "Uttar Pradesh",
+    "category": "River",
+    "lat": 25.307,
+    "lon": 83.01,
+    "note": "The Ganga supports a vast alluvial plain and agricultural economy; Varanasi's ghats illustrate its religious and cultural importance."
+  },
+  {
+    "id": 105,
+    "name": "Yamuna (Delhi reach)",
+    "state": "Delhi",
+    "category": "River",
+    "lat": 28.65,
+    "lon": 77.251,
+    "note": "A major Ganga tributary rising in the Himalayas; sustains agriculture and cities but faces substantial pollution pressures."
+  },
+  {
+    "id": 106,
+    "name": "Brahmaputra (Guwahati reach)",
+    "state": "Assam",
+    "category": "River",
+    "lat": 26.191,
+    "lon": 91.737,
+    "note": "A transboundary river flowing through Assam; its floodplains, sediment and shifting channels shape settlement and farming."
+  },
+  {
+    "id": 107,
+    "name": "Indus (Leh reach)",
+    "state": "Ladakh",
+    "category": "River",
+    "lat": 34.101,
+    "lon": 77.617,
+    "note": "A transboundary river and cradle of ancient civilisation downstream; in Ladakh it supports settlements in a cold desert."
+  },
+  {
+    "id": 108,
+    "name": "Sutlej (Bhakra reach)",
+    "state": "Himachal Pradesh",
+    "category": "River",
+    "lat": 31.41,
+    "lon": 76.434,
+    "note": "A major Indus tributary; the Bhakra project transformed irrigation and electricity supply in northern India."
+  },
+  {
+    "id": 109,
+    "name": "Beas (Kullu reach)",
+    "state": "Himachal Pradesh",
+    "category": "River",
+    "lat": 31.958,
+    "lon": 77.108,
+    "note": "A Himalayan tributary of the Sutlej; the Kullu valley illustrates the river's role in mountain settlement and tourism."
+  },
+  {
+    "id": 110,
+    "name": "Ravi (Chamba reach)",
+    "state": "Himachal Pradesh",
+    "category": "River",
+    "lat": 32.552,
+    "lon": 76.122,
+    "note": "One of the historical rivers of Punjab, flowing from the Himalaya toward the Indus system."
+  },
+  {
+    "id": 111,
+    "name": "Chenab (Akhnoor reach)",
+    "state": "Jammu and Kashmir",
+    "category": "River",
+    "lat": 32.887,
+    "lon": 74.736,
+    "note": "Formed by the Chandra and Bhaga rivers; its deep valleys offer hydropower potential and shape mountain transport."
+  },
+  {
+    "id": 112,
+    "name": "Jhelum (Srinagar reach)",
+    "state": "Jammu and Kashmir",
+    "category": "River",
+    "lat": 34.078,
+    "lon": 74.799,
+    "note": "Drains the Kashmir Valley and Wular Lake before joining the Indus system downstream; central to Kashmir's urban history."
+  },
+  {
+    "id": 113,
+    "name": "Narmada (Jabalpur reach)",
+    "state": "Madhya Pradesh",
+    "category": "River",
+    "lat": 23.133,
+    "lon": 79.808,
+    "note": "Flows west between the Vindhya and Satpura regions to the Arabian Sea; known for rift valley geology and pilgrimage."
+  },
+  {
+    "id": 114,
+    "name": "Tapi (Surat reach)",
+    "state": "Gujarat",
+    "category": "River",
+    "lat": 21.201,
+    "lon": 72.819,
+    "note": "A west-flowing peninsular river draining toward the Gulf of Khambhat; supports irrigation and Surat's urban region."
+  },
+  {
+    "id": 115,
+    "name": "Godavari (Rajamahendravaram reach)",
+    "state": "Andhra Pradesh",
+    "category": "River",
+    "lat": 17.006,
+    "lon": 81.766,
+    "note": "A major peninsular river rising near Nashik; its extensive basin and delta support agriculture and pilgrimage."
+  },
+  {
+    "id": 116,
+    "name": "Krishna (Vijayawada reach)",
+    "state": "Andhra Pradesh",
+    "category": "River",
+    "lat": 16.505,
+    "lon": 80.595,
+    "note": "Rises in the Western Ghats and flows east into the Bay of Bengal; irrigation and dams shape its basin."
+  },
+  {
+    "id": 117,
+    "name": "Kaveri (Tiruchirappalli reach)",
+    "state": "Tamil Nadu",
+    "category": "River",
+    "lat": 10.849,
+    "lon": 78.69,
+    "note": "Rises at Talakaveri in Karnataka; its delta sustained Chola agriculture and remains central to regional water management."
+  },
+  {
+    "id": 118,
+    "name": "Mahanadi (Cuttack reach)",
+    "state": "Odisha",
+    "category": "River",
+    "lat": 20.485,
+    "lon": 85.868,
+    "note": "A major east-flowing river draining central and eastern India; its delta is agriculturally important and flood-prone."
+  },
+  {
+    "id": 119,
+    "name": "Chambal (Kota reach)",
+    "state": "Rajasthan",
+    "category": "River",
+    "lat": 25.197,
+    "lon": 75.832,
+    "note": "A Yamuna tributary with ravines and important aquatic habitat, including gharial conservation reaches."
+  },
+  {
+    "id": 120,
+    "name": "Damodar (Durgapur reach)",
+    "state": "West Bengal",
+    "category": "River",
+    "lat": 23.505,
+    "lon": 87.311,
+    "note": "Drains the coal-bearing plateau; dams and industrial development transformed its historically flood-prone valley."
+  },
+  {
+    "id": 121,
+    "name": "Teesta (Rangpo reach)",
+    "state": "Sikkim",
+    "category": "River",
+    "lat": 27.178,
+    "lon": 88.529,
+    "note": "A Himalayan river flowing through Sikkim and West Bengal toward Bangladesh; hydropower and sediment transport are key issues."
+  },
+  {
+    "id": 122,
+    "name": "Periyar (Aluva reach)",
+    "state": "Kerala",
+    "category": "River",
+    "lat": 10.11,
+    "lon": 76.35,
+    "note": "A major Kerala river supporting drinking water, irrigation and electricity; flows through the Western Ghats."
+  },
+  {
+    "id": 123,
+    "name": "Sabarmati (Ahmedabad reach)",
+    "state": "Gujarat",
+    "category": "River",
+    "lat": 23.032,
+    "lon": 72.574,
+    "note": "A seasonal western river historically connected with Ahmedabad's growth and Gandhi's ashram."
+  },
+  {
+    "id": 124,
+    "name": "Luni (Balotra reach)",
+    "state": "Rajasthan",
+    "category": "River",
+    "lat": 25.833,
+    "lon": 72.23,
+    "note": "A desert river flowing southwest toward the Rann of Kutch; illustrates drainage in arid environments."
+  },
+  {
+    "id": 125,
+    "name": "Subarnarekha (Jamshedpur reach)",
+    "state": "Jharkhand",
+    "category": "River",
+    "lat": 22.827,
+    "lon": 86.205,
+    "note": "A plateau river flowing across eastern India to the Bay of Bengal, connecting mining, industry and coastal drainage."
+  },
+  {
+    "id": 126,
+    "name": "Pennar (Nellore reach)",
+    "state": "Andhra Pradesh",
+    "category": "River",
+    "lat": 14.471,
+    "lon": 79.988,
+    "note": "An east-flowing river of the southern peninsula; its seasonal basin supports irrigation in relatively dry regions."
+  },
+  {
+    "id": 127,
+    "name": "Mandovi (Panaji reach)",
+    "state": "Goa",
+    "category": "River",
+    "lat": 15.505,
+    "lon": 73.822,
+    "note": "A tidal river connecting Goa's interior to the Arabian Sea; central to estuarine ecology and port history."
+  },
+  {
+    "id": 128,
+    "name": "Barak (Silchar reach)",
+    "state": "Assam",
+    "category": "River",
+    "lat": 24.832,
+    "lon": 92.801,
+    "note": "Drains northeastern hills into Bangladesh's river network; the valley supports agriculture and trade."
+  },
+  {
+    "id": 129,
+    "name": "Ghaggar (Panchkula reach)",
+    "state": "Haryana",
+    "category": "River",
+    "lat": 30.665,
+    "lon": 76.87,
+    "note": "A seasonal river of the northwestern plains; its palaeochannels are studied in relation to Harappan settlement patterns."
+  },
+  {
+    "id": 130,
+    "name": "Dal Lake",
+    "state": "Jammu and Kashmir",
+    "category": "Lake",
+    "lat": 34.112,
+    "lon": 74.86,
+    "note": "An urban lake known for floating gardens and houseboats; conservation addresses sewage, sediment and encroachment."
+  },
+  {
+    "id": 131,
+    "name": "Wular Lake",
+    "state": "Jammu and Kashmir",
+    "category": "Lake",
+    "lat": 34.34,
+    "lon": 74.586,
+    "note": "A large freshwater lake in the Jhelum basin that helps regulate floods and supports fisheries and waterbirds."
+  },
+  {
+    "id": 132,
+    "name": "Pangong Tso",
+    "state": "Ladakh",
+    "category": "Lake",
+    "lat": 33.745,
+    "lon": 78.704,
+    "note": "A high-altitude saline lake crossing a disputed international frontier; an example of a closed Himalayan drainage basin."
+  },
+  {
+    "id": 133,
+    "name": "Tso Moriri",
+    "state": "Ladakh",
+    "category": "Lake",
+    "lat": 32.91,
+    "lon": 78.31,
+    "note": "A high-altitude wetland supporting migratory birds and pastoral communities in the Changthang landscape."
+  },
+  {
+    "id": 134,
+    "name": "Chilika Lake",
+    "state": "Odisha",
+    "category": "Lake",
+    "lat": 19.71,
+    "lon": 85.32,
+    "note": "A brackish coastal lagoon supporting fisheries, migratory waterbirds and Irrawaddy dolphins."
+  },
+  {
+    "id": 135,
+    "name": "Loktak Lake",
+    "state": "Manipur",
+    "category": "Lake",
+    "lat": 24.55,
+    "lon": 93.8,
+    "note": "Known for floating masses of vegetation called phumdis; supports livelihoods and the habitat of the sangai deer."
+  },
+  {
+    "id": 136,
+    "name": "Vembanad Lake",
+    "state": "Kerala",
+    "category": "Lake",
+    "lat": 9.61,
+    "lon": 76.385,
+    "note": "A long backwater and lagoon system central to fishing, paddy farming and the Kuttanad landscape."
+  },
+  {
+    "id": 137,
+    "name": "Sambhar Lake",
+    "state": "Rajasthan",
+    "category": "Lake",
+    "lat": 26.956,
+    "lon": 75.06,
+    "note": "An inland saline lake important for salt production and migratory birds; sensitive to hydrological change."
+  },
+  {
+    "id": 138,
+    "name": "Pulicat Lake",
+    "state": "Andhra Pradesh",
+    "category": "Lake",
+    "lat": 13.57,
+    "lon": 80.21,
+    "note": "A brackish lagoon shared with Tamil Nadu; sand barriers, tidal exchange and bird habitat define its ecology."
+  },
+  {
+    "id": 139,
+    "name": "Kolleru Lake",
+    "state": "Andhra Pradesh",
+    "category": "Lake",
+    "lat": 16.67,
+    "lon": 81.22,
+    "note": "A freshwater lake between the Krishna and Godavari deltas; important for flood storage and waterbirds."
+  },
+  {
+    "id": 140,
+    "name": "Nainital Lake",
+    "state": "Uttarakhand",
+    "category": "Lake",
+    "lat": 29.382,
+    "lon": 79.462,
+    "note": "A Himalayan urban lake around which a colonial-era hill town developed; illustrates catchment conservation issues."
+  },
+  {
+    "id": 141,
+    "name": "Lonar Lake",
+    "state": "Maharashtra",
+    "category": "Lake",
+    "lat": 19.976,
+    "lon": 76.508,
+    "note": "A meteorite-impact crater in Deccan basalt; its saline and alkaline waters offer a distinctive geological and ecological laboratory."
+  },
+  {
+    "id": 142,
+    "name": "Tsomgo Lake",
+    "state": "Sikkim",
+    "category": "Lake",
+    "lat": 27.375,
+    "lon": 88.764,
+    "note": "A high-altitude glacial lake near Gangtok, culturally significant to local communities and sensitive to seasonal freezing."
+  },
+  {
+    "id": 143,
+    "name": "Umiam Lake",
+    "state": "Meghalaya",
+    "category": "Lake",
+    "lat": 25.665,
+    "lon": 91.901,
+    "note": "A reservoir created for hydroelectricity in the Khasi Hills; supports recreation and water-resource study."
+  },
+  {
+    "id": 144,
+    "name": "Rudrasagar Lake",
+    "state": "Tripura",
+    "category": "Lake",
+    "lat": 23.505,
+    "lon": 91.319,
+    "note": "A wetland associated with Neermahal palace; provides fishing habitat and supports waterbirds."
+  },
+  {
+    "id": 145,
+    "name": "Hussain Sagar",
+    "state": "Telangana",
+    "category": "Lake",
+    "lat": 17.423,
+    "lon": 78.473,
+    "note": "A reservoir created in the sixteenth century between Hyderabad and Secunderabad; illustrates urban water history."
+  },
+  {
+    "id": 146,
+    "name": "Sukhna Lake",
+    "state": "Chandigarh",
+    "category": "Lake",
+    "lat": 30.742,
+    "lon": 76.82,
+    "note": "A man-made reservoir created during Chandigarh's development; important for recreation and catchment management."
+  },
+  {
+    "id": 147,
+    "name": "Kanwar Lake",
+    "state": "Bihar",
+    "category": "Lake",
+    "lat": 25.609,
+    "lon": 86.139,
+    "note": "An oxbow wetland of the Ganga plains; provides habitat for migratory birds and illustrates changing river channels."
+  },
+  {
+    "id": 148,
+    "name": "Renuka Lake",
+    "state": "Himachal Pradesh",
+    "category": "Lake",
+    "lat": 30.61,
+    "lon": 77.456,
+    "note": "A freshwater lake in the lower Himalayas, associated with pilgrimage traditions and surrounding forest habitat."
+  },
+  {
+    "id": 149,
+    "name": "Kaziranga National Park",
+    "state": "Assam",
+    "category": "Forest",
+    "lat": 26.577,
+    "lon": 93.171,
+    "note": "Brahmaputra floodplain grasslands and wetlands support the greater one-horned rhinoceros and other wildlife.",
+    "unesco": {
+      "property": "Kaziranga National Park",
+      "year": "1985"
+    }
+  },
+  {
+    "id": 150,
+    "name": "Manas National Park",
+    "state": "Assam",
+    "category": "Forest",
+    "lat": 26.71,
+    "lon": 90.94,
+    "note": "A Himalayan foothill landscape of forests and grasslands linking wildlife habitat across the Bhutan border.",
+    "unesco": {
+      "property": "Manas Wildlife Sanctuary",
+      "year": "1985"
+    }
+  },
+  {
+    "id": 151,
+    "name": "Sundarbans",
+    "state": "West Bengal",
+    "category": "Forest",
+    "lat": 21.95,
+    "lon": 88.88,
+    "note": "Tidal mangrove forests in the Ganga-Brahmaputra-Meghna delta protect coastlines and support Bengal tigers and fishing livelihoods.",
+    "unesco": {
+      "property": "Sundarbans National Park",
+      "year": "1987"
+    }
+  },
+  {
+    "id": 152,
+    "name": "Jim Corbett National Park",
+    "state": "Uttarakhand",
+    "category": "Forest",
+    "lat": 29.53,
+    "lon": 78.775,
+    "note": "Established in 1936 as Hailey National Park; an early landmark of Indian wildlife conservation and Project Tiger."
+  },
+  {
+    "id": 153,
+    "name": "Gir National Park",
+    "state": "Gujarat",
+    "category": "Forest",
+    "lat": 21.135,
+    "lon": 70.825,
+    "note": "Dry forests and scrub support the only wild population of Asiatic lions in the wider Gir landscape."
+  },
+  {
+    "id": 154,
+    "name": "Ranthambore National Park",
+    "state": "Rajasthan",
+    "category": "Forest",
+    "lat": 26.02,
+    "lon": 76.51,
+    "note": "Dry deciduous forests around a historic hill fort; a major tiger conservation landscape."
+  },
+  {
+    "id": 155,
+    "name": "Keoladeo National Park",
+    "state": "Rajasthan",
+    "category": "Forest",
+    "lat": 27.157,
+    "lon": 77.523,
+    "note": "A managed wetland formerly used for royal hunting; internationally important for waterbirds.",
+    "unesco": {
+      "property": "Keoladeo National Park",
+      "year": "1985"
+    }
+  },
+  {
+    "id": 156,
+    "name": "Kanha National Park",
+    "state": "Madhya Pradesh",
+    "category": "Forest",
+    "lat": 22.334,
+    "lon": 80.611,
+    "note": "Sal forests and meadows support tigers and conservation of the hard-ground barasingha."
+  },
+  {
+    "id": 157,
+    "name": "Bandhavgarh National Park",
+    "state": "Madhya Pradesh",
+    "category": "Forest",
+    "lat": 23.68,
+    "lon": 81.03,
+    "note": "Central Indian forests surrounding a historic hill fort; important tiger habitat."
+  },
+  {
+    "id": 158,
+    "name": "Pench National Park",
+    "state": "Madhya Pradesh",
+    "category": "Forest",
+    "lat": 21.78,
+    "lon": 79.3,
+    "note": "Teak and mixed forests in a landscape shared with Maharashtra; illustrates wildlife corridors and river ecology."
+  },
+  {
+    "id": 159,
+    "name": "Satpura National Park",
+    "state": "Madhya Pradesh",
+    "category": "Forest",
+    "lat": 22.49,
+    "lon": 78.35,
+    "note": "Rugged sandstone hills, forests and valleys provide a diverse central Indian wildlife habitat."
+  },
+  {
+    "id": 160,
+    "name": "Tadoba-Andhari Tiger Reserve",
+    "state": "Maharashtra",
+    "category": "Forest",
+    "lat": 20.24,
+    "lon": 79.35,
+    "note": "Dry deciduous forests in eastern Maharashtra are important tiger habitat and a case study in conservation near villages."
+  },
+  {
+    "id": 161,
+    "name": "Bandipur National Park",
+    "state": "Karnataka",
+    "category": "Forest",
+    "lat": 11.667,
+    "lon": 76.629,
+    "note": "Part of the Nilgiri landscape, connecting elephant and tiger habitat across state borders."
+  },
+  {
+    "id": 162,
+    "name": "Nagarahole National Park",
+    "state": "Karnataka",
+    "category": "Forest",
+    "lat": 12.035,
+    "lon": 76.12,
+    "note": "Forests and river valleys support elephants, tigers and other mammals within the Nilgiri biosphere landscape."
+  },
+  {
+    "id": 163,
+    "name": "Kudremukh National Park",
+    "state": "Karnataka",
+    "category": "Forest",
+    "lat": 13.136,
+    "lon": 75.269,
+    "note": "Western Ghats montane grasslands and shola forests form important river catchments and biodiversity habitat."
+  },
+  {
+    "id": 164,
+    "name": "Bhadra Tiger Reserve",
+    "state": "Karnataka",
+    "category": "Forest",
+    "lat": 13.675,
+    "lon": 75.65,
+    "note": "Western Ghats forests in the Bhadra River catchment support wildlife and water security."
+  },
+  {
+    "id": 165,
+    "name": "Dandeli-Anshi (Kali Tiger Reserve)",
+    "state": "Karnataka",
+    "category": "Forest",
+    "lat": 15.04,
+    "lon": 74.415,
+    "note": "Evergreen and deciduous forests in the Kali basin support hornbills, large mammals and river ecosystems."
+  },
+  {
+    "id": 166,
+    "name": "Periyar Tiger Reserve",
+    "state": "Kerala",
+    "category": "Forest",
+    "lat": 9.47,
+    "lon": 77.17,
+    "note": "Forested catchment around a reservoir in the Cardamom Hills; important elephant and tiger habitat."
+  },
+  {
+    "id": 167,
+    "name": "Silent Valley National Park",
+    "state": "Kerala",
+    "category": "Forest",
+    "lat": 11.12,
+    "lon": 76.45,
+    "note": "Tropical evergreen forest protected after a major campaign against a proposed hydroelectric project."
+  },
+  {
+    "id": 168,
+    "name": "Eravikulam National Park",
+    "state": "Kerala",
+    "category": "Forest",
+    "lat": 10.17,
+    "lon": 77.05,
+    "note": "High-altitude grasslands and shola forests are habitat for the Nilgiri tahr and seasonal flowering plants.",
+    "unesco": {
+      "property": "Western Ghats",
+      "year": "2012"
+    }
+  },
+  {
+    "id": 169,
+    "name": "Mudumalai Tiger Reserve",
+    "state": "Tamil Nadu",
+    "category": "Forest",
+    "lat": 11.57,
+    "lon": 76.53,
+    "note": "A wildlife corridor linking the Western and Eastern Ghats landscapes; supports elephant movement."
+  },
+  {
+    "id": 170,
+    "name": "Gulf of Mannar Marine National Park",
+    "state": "Tamil Nadu",
+    "category": "Forest",
+    "lat": 9.15,
+    "lon": 79.17,
+    "note": "Marine islands, coral reefs and seagrass beds support diverse life including dugongs in the wider gulf."
+  },
+  {
+    "id": 171,
+    "name": "Similipal National Park",
+    "state": "Odisha",
+    "category": "Forest",
+    "lat": 21.86,
+    "lon": 86.36,
+    "note": "Sal forests, waterfalls and plateaus form a major conservation landscape in northern Odisha."
+  },
+  {
+    "id": 172,
+    "name": "Bhitarkanika National Park",
+    "state": "Odisha",
+    "category": "Forest",
+    "lat": 20.74,
+    "lon": 86.87,
+    "note": "Mangrove wetlands and tidal creeks provide habitat for saltwater crocodiles and waterbirds."
+  },
+  {
+    "id": 173,
+    "name": "Namdapha National Park",
+    "state": "Arunachal Pradesh",
+    "category": "Forest",
+    "lat": 27.49,
+    "lon": 96.39,
+    "note": "A biodiverse eastern Himalayan landscape spanning tropical forest to high mountains."
+  },
+  {
+    "id": 174,
+    "name": "Pakke Tiger Reserve",
+    "state": "Arunachal Pradesh",
+    "category": "Forest",
+    "lat": 27.05,
+    "lon": 92.96,
+    "note": "Foothill forests in the Eastern Himalayas, noted for hornbill conservation and community participation."
+  },
+  {
+    "id": 175,
+    "name": "Great Himalayan National Park",
+    "state": "Himachal Pradesh",
+    "category": "Forest",
+    "lat": 31.76,
+    "lon": 77.54,
+    "note": "Protected alpine meadows, forests and mountain catchments illustrate western Himalayan biodiversity.",
+    "unesco": {
+      "property": "Great Himalayan National Park Conservation Area",
+      "year": "2014"
+    }
+  },
+  {
+    "id": 176,
+    "name": "Hemis National Park",
+    "state": "Ladakh",
+    "category": "Forest",
+    "lat": 33.9,
+    "lon": 77.35,
+    "note": "A high-altitude cold-desert protected landscape and important snow leopard habitat."
+  },
+  {
+    "id": 177,
+    "name": "Dachigam National Park",
+    "state": "Jammu and Kashmir",
+    "category": "Forest",
+    "lat": 34.14,
+    "lon": 75.03,
+    "note": "Forested Himalayan slopes near Srinagar provide habitat for the threatened Kashmir stag, or hangul."
+  },
+  {
+    "id": 178,
+    "name": "Khangchendzonga National Park",
+    "state": "Sikkim",
+    "category": "Forest",
+    "lat": 27.72,
+    "lon": 88.22,
+    "note": "A high Himalayan landscape of glaciers, forests and sacred mountains with exceptional ecological and cultural value.",
+    "unesco": {
+      "property": "Khangchendzonga National Park",
+      "year": "2016"
+    }
+  },
+  {
+    "id": 179,
+    "name": "Keibul Lamjao National Park",
+    "state": "Manipur",
+    "category": "Forest",
+    "lat": 24.47,
+    "lon": 93.81,
+    "note": "Floating vegetation on Loktak Lake supports the endangered sangai deer and a distinctive wetland ecosystem."
+  },
+  {
+    "id": 180,
+    "name": "Nokrek National Park",
+    "state": "Meghalaya",
+    "category": "Forest",
+    "lat": 25.46,
+    "lon": 90.32,
+    "note": "Garo Hills forests conserve wild citrus relatives and diverse subtropical biodiversity."
+  },
+  {
+    "id": 181,
+    "name": "Balpakram National Park",
+    "state": "Meghalaya",
+    "category": "Forest",
+    "lat": 25.25,
+    "lon": 90.85,
+    "note": "A plateau and gorge landscape with forests, wildlife and cultural significance to Garo communities."
+  },
+  {
+    "id": 182,
+    "name": "Dampa Tiger Reserve",
+    "state": "Mizoram",
+    "category": "Forest",
+    "lat": 23.65,
+    "lon": 92.35,
+    "note": "Forested hills near the Bangladesh border provide habitat for diverse mammals, birds and plants."
+  },
+  {
+    "id": 183,
+    "name": "Ntangki National Park",
+    "state": "Nagaland",
+    "category": "Forest",
+    "lat": 25.6,
+    "lon": 93.46,
+    "note": "Lowland and hill forests in Nagaland conserve regional biodiversity and habitat connectivity."
+  },
+  {
+    "id": 184,
+    "name": "Betla National Park",
+    "state": "Jharkhand",
+    "category": "Forest",
+    "lat": 23.87,
+    "lon": 84.2,
+    "note": "Part of the Palamau landscape, combining forests, wildlife and remnants of historic forts."
+  },
+  {
+    "id": 185,
+    "name": "Indravati National Park",
+    "state": "Chhattisgarh",
+    "category": "Forest",
+    "lat": 19.18,
+    "lon": 80.43,
+    "note": "Forests and grasslands in the Indravati basin provide habitat for wild buffalo and other wildlife."
+  },
+  {
+    "id": 186,
+    "name": "Kanger Valley National Park",
+    "state": "Chhattisgarh",
+    "category": "Forest",
+    "lat": 18.85,
+    "lon": 82.03,
+    "note": "A forested valley near Jagdalpur with limestone caves and rich biodiversity."
+  },
+  {
+    "id": 187,
+    "name": "Valmiki Tiger Reserve",
+    "state": "Bihar",
+    "category": "Forest",
+    "lat": 27.33,
+    "lon": 84.1,
+    "note": "Terai foothill forests along the Nepal border support tigers and transboundary wildlife corridors."
+  },
+  {
+    "id": 188,
+    "name": "Dudhwa National Park",
+    "state": "Uttar Pradesh",
+    "category": "Forest",
+    "lat": 28.49,
+    "lon": 80.62,
+    "note": "Terai grasslands and sal forests support swamp deer, rhinos and tigers."
+  },
+  {
+    "id": 189,
+    "name": "Sultanpur National Park",
+    "state": "Haryana",
+    "category": "Forest",
+    "lat": 28.46,
+    "lon": 76.89,
+    "note": "A wetland close to the National Capital Region that provides seasonal habitat for migratory birds."
+  },
+  {
+    "id": 190,
+    "name": "Kalesar National Park",
+    "state": "Haryana",
+    "category": "Forest",
+    "lat": 30.36,
+    "lon": 77.56,
+    "note": "Shivalik foothill forests support wildlife and connect to adjoining Himalayan foothill habitats."
+  },
+  {
+    "id": 191,
+    "name": "Neyyar Wildlife Sanctuary",
+    "state": "Kerala",
+    "category": "Forest",
+    "lat": 8.57,
+    "lon": 77.16,
+    "note": "Southern Western Ghats forests and reservoir catchments support diverse plant and animal life."
+  },
+  {
+    "id": 192,
+    "name": "Bhagwan Mahavir Sanctuary",
+    "state": "Goa",
+    "category": "Forest",
+    "lat": 15.34,
+    "lon": 74.25,
+    "note": "Goa's Western Ghats forest landscape includes the Dudhsagar waterfall and important wildlife habitat."
+  },
+  {
+    "id": 193,
+    "name": "Sri Venkateswara National Park",
+    "state": "Andhra Pradesh",
+    "category": "Forest",
+    "lat": 13.68,
+    "lon": 79.36,
+    "note": "Eastern Ghats forests around Tirupati support endemic plants including red sanders in the wider region."
+  },
+  {
+    "id": 194,
+    "name": "Kawal Tiger Reserve",
+    "state": "Telangana",
+    "category": "Forest",
+    "lat": 19.18,
+    "lon": 78.8,
+    "note": "Dry deciduous forests in the Godavari basin form an important conservation and connectivity landscape."
+  },
+  {
+    "id": 195,
+    "name": "Nagarjunasagar-Srisailam Tiger Reserve",
+    "state": "Andhra Pradesh",
+    "category": "Forest",
+    "lat": 16.05,
+    "lon": 78.86,
+    "note": "A large forested landscape spanning the Nallamala Hills and Krishna River gorge across Andhra Pradesh and Telangana."
+  },
+  {
+    "id": 196,
+    "name": "Sepahijala Wildlife Sanctuary",
+    "state": "Tripura",
+    "category": "Forest",
+    "lat": 23.66,
+    "lon": 91.32,
+    "note": "A forest and wetland landscape supporting primates, birds and conservation education."
+  },
+  {
+    "id": 197,
+    "name": "Mahatma Gandhi Marine National Park",
+    "state": "Andaman and Nicobar Islands",
+    "category": "Forest",
+    "lat": 11.56,
+    "lon": 92.61,
+    "note": "Island reefs, mangroves and marine habitats illustrate tropical coastal biodiversity."
+  },
+  {
+    "id": 198,
+    "name": "Indira Gandhi Wildlife Sanctuary",
+    "state": "Tamil Nadu",
+    "category": "Forest",
+    "lat": 10.43,
+    "lon": 77.05,
+    "note": "Part of the Anamalai landscape, conserving rainforest, grassland and elephant habitat."
+  },
+  {
+    "id": 199,
+    "name": "Himalayas (Garhwal sector)",
+    "state": "Uttarakhand",
+    "category": "Mountain",
+    "lat": 30.85,
+    "lon": 79.12,
+    "note": "Young fold mountains formed by the collision of the Indian and Eurasian plates; major glaciers feed northern rivers."
+  },
+  {
+    "id": 200,
+    "name": "Karakoram (Nubra sector)",
+    "state": "Ladakh",
+    "category": "Mountain",
+    "lat": 34.9,
+    "lon": 77.55,
+    "note": "A high mountain system with extensive glaciers; the landscape illustrates tectonics and cold-climate processes."
+  },
+  {
+    "id": 201,
+    "name": "Nanda Devi",
+    "state": "Uttarakhand",
+    "category": "Mountain",
+    "lat": 30.375,
+    "lon": 79.97,
+    "note": "A high Himalayan peak surrounded by a distinctive glacial basin and protected biodiversity landscape."
+  },
+  {
+    "id": 202,
+    "name": "Khangchendzonga (Kanchenjunga)",
+    "state": "Sikkim",
+    "category": "Mountain",
+    "lat": 27.702,
+    "lon": 88.148,
+    "note": "The world's third-highest summit lies on the India-Nepal frontier; sacred in Sikkimese traditions."
+  },
+  {
+    "id": 203,
+    "name": "Aravalli Hills (Mount Abu)",
+    "state": "Rajasthan",
+    "category": "Mountain",
+    "lat": 24.649,
+    "lon": 72.78,
+    "note": "An ancient eroded mountain system influencing drainage and climate in northwestern India."
+  },
+  {
+    "id": 204,
+    "name": "Vindhya Range (central sector)",
+    "state": "Madhya Pradesh",
+    "category": "Mountain",
+    "lat": 23.85,
+    "lon": 78.55,
+    "note": "A series of escarpments and hills north of the Narmada valley; important in central Indian geography and history."
+  },
+  {
+    "id": 205,
+    "name": "Satpura Range (Pachmarhi)",
+    "state": "Madhya Pradesh",
+    "category": "Mountain",
+    "lat": 22.47,
+    "lon": 78.43,
+    "note": "A central Indian highland south of the Narmada with forests, sandstone escarpments and plateaus."
+  },
+  {
+    "id": 206,
+    "name": "Western Ghats (Sahyadri)",
+    "state": "Maharashtra",
+    "category": "Mountain",
+    "lat": 17.93,
+    "lon": 73.65,
+    "note": "A western escarpment influencing monsoon rainfall and river sources; a globally important biodiversity landscape."
+  },
+  {
+    "id": 207,
+    "name": "Eastern Ghats (Araku sector)",
+    "state": "Andhra Pradesh",
+    "category": "Mountain",
+    "lat": 18.32,
+    "lon": 82.88,
+    "note": "Discontinuous ranges along eastern peninsular India, cut by rivers; support forests and diverse upland communities."
+  },
+  {
+    "id": 208,
+    "name": "Nilgiri Hills (Doddabetta)",
+    "state": "Tamil Nadu",
+    "category": "Mountain",
+    "lat": 11.402,
+    "lon": 76.736,
+    "note": "A mountain junction in southern India with montane grasslands, shola forests and tea-growing landscapes."
+  },
+  {
+    "id": 209,
+    "name": "Anamudi",
+    "state": "Kerala",
+    "category": "Mountain",
+    "lat": 10.169,
+    "lon": 77.06,
+    "note": "The highest peak in peninsular India; located in the southern Western Ghats with distinctive montane vegetation."
+  },
+  {
+    "id": 210,
+    "name": "Khasi Hills",
+    "state": "Meghalaya",
+    "category": "Mountain",
+    "lat": 25.3,
+    "lon": 91.73,
+    "note": "A plateau escarpment exposed to moisture-bearing monsoon winds; known for high rainfall and limestone landscapes."
+  },
+  {
+    "id": 211,
+    "name": "Garo Hills",
+    "state": "Meghalaya",
+    "category": "Mountain",
+    "lat": 25.55,
+    "lon": 90.25,
+    "note": "Forested western Meghalaya hills support diverse biodiversity and Garo cultural landscapes."
+  },
+  {
+    "id": 212,
+    "name": "Dzukou Valley",
+    "state": "Nagaland",
+    "category": "Valley",
+    "lat": 25.55,
+    "lon": 94.05,
+    "note": "A high valley on the Nagaland-Manipur border known for seasonal flowers and grass-covered hills."
+  },
+  {
+    "id": 213,
+    "name": "Kashmir Valley",
+    "state": "Jammu and Kashmir",
+    "category": "Valley",
+    "lat": 34.05,
+    "lon": 74.78,
+    "note": "An intermontane basin drained by the Jhelum; a long-standing centre of agriculture, crafts and cultural exchange."
+  },
+  {
+    "id": 214,
+    "name": "Nubra Valley",
+    "state": "Ladakh",
+    "category": "Valley",
+    "lat": 34.65,
+    "lon": 77.58,
+    "note": "A cold-desert valley of the Shyok and Nubra rivers, historically linked with trans-Himalayan caravan routes."
+  },
+  {
+    "id": 215,
+    "name": "Spiti Valley",
+    "state": "Himachal Pradesh",
+    "category": "Valley",
+    "lat": 32.23,
+    "lon": 78.07,
+    "note": "A high-altitude dry valley with Tibetan Buddhist monasteries and geology visible in exposed sedimentary rocks."
+  },
+  {
+    "id": 216,
+    "name": "Kullu Valley",
+    "state": "Himachal Pradesh",
+    "category": "Valley",
+    "lat": 31.98,
+    "lon": 77.13,
+    "note": "A Beas River valley known for orchards, traditional temples and settlement on mountain terraces."
+  },
+  {
+    "id": 217,
+    "name": "Valley of Flowers",
+    "state": "Uttarakhand",
+    "category": "Valley",
+    "lat": 30.73,
+    "lon": 79.59,
+    "note": "An alpine valley with seasonal flowering plants, protected for its Himalayan biodiversity.",
+    "unesco": {
+      "property": "Nanda Devi and Valley of Flowers National Parks",
+      "year": "1988 / 2005"
+    }
+  },
+  {
+    "id": 218,
+    "name": "Doon Valley",
+    "state": "Uttarakhand",
+    "category": "Valley",
+    "lat": 30.32,
+    "lon": 78.07,
+    "note": "A longitudinal valley between Himalayan foothill ranges; supports agriculture, forests and urban development."
+  },
+  {
+    "id": 219,
+    "name": "Araku Valley",
+    "state": "Andhra Pradesh",
+    "category": "Valley",
+    "lat": 18.333,
+    "lon": 82.877,
+    "note": "An Eastern Ghats upland valley known for coffee cultivation and diverse Adivasi communities."
+  },
+  {
+    "id": 220,
+    "name": "Ziro Valley",
+    "state": "Arunachal Pradesh",
+    "category": "Valley",
+    "lat": 27.55,
+    "lon": 93.83,
+    "note": "Apatani communities practise distinctive wet-rice cultivation and water management in this mountain valley."
+  },
+  {
+    "id": 221,
+    "name": "Yumthang Valley",
+    "state": "Sikkim",
+    "category": "Valley",
+    "lat": 27.825,
+    "lon": 88.704,
+    "note": "A high Himalayan valley with rhododendrons, alpine meadows and seasonal changes in vegetation."
+  },
+  {
+    "id": 222,
+    "name": "Dibang Valley",
+    "state": "Arunachal Pradesh",
+    "category": "Valley",
+    "lat": 28.78,
+    "lon": 95.9,
+    "note": "A rugged eastern Himalayan river basin with rich biodiversity and Indigenous cultural landscapes."
+  },
+  {
+    "id": 223,
+    "name": "Thar Desert",
+    "state": "Rajasthan",
+    "category": "Landscape",
+    "lat": 26.8,
+    "lon": 70.6,
+    "note": "A hot desert with dunes, sparse vegetation and settlements adapted to limited rainfall; historic trade routes crossed it."
+  },
+  {
+    "id": 224,
+    "name": "Great Rann of Kutch",
+    "state": "Gujarat",
+    "category": "Landscape",
+    "lat": 23.85,
+    "lon": 70.1,
+    "note": "A seasonal salt marsh that alternates between inundation and dry salt flats; important for birds and pastoral livelihoods."
+  },
+  {
+    "id": 225,
+    "name": "Deccan Plateau",
+    "state": "Karnataka",
+    "category": "Landscape",
+    "lat": 15.5,
+    "lon": 76.0,
+    "note": "A large peninsular upland with ancient rocks and river basins; basaltic lava flows cover extensive northern portions."
+  },
+  {
+    "id": 226,
+    "name": "Chota Nagpur Plateau",
+    "state": "Jharkhand",
+    "category": "Landscape",
+    "lat": 23.5,
+    "lon": 85.1,
+    "note": "A mineral-rich plateau with forests, waterfalls and diverse Adivasi cultural landscapes; central to industrial geography."
+  },
+  {
+    "id": 227,
+    "name": "Malwa Plateau",
+    "state": "Madhya Pradesh",
+    "category": "Landscape",
+    "lat": 23.1,
+    "lon": 75.75,
+    "note": "A volcanic upland with fertile black soils and a history of agriculture, trade and regional kingdoms."
+  },
+  {
+    "id": 228,
+    "name": "Konkan Coast",
+    "state": "Maharashtra",
+    "category": "Landscape",
+    "lat": 17.0,
+    "lon": 73.35,
+    "note": "A narrow coastal belt between the Arabian Sea and Western Ghats, shaped by estuaries, fishing and maritime trade."
+  },
+  {
+    "id": 229,
+    "name": "Malabar Coast",
+    "state": "Kerala",
+    "category": "Landscape",
+    "lat": 11.2,
+    "lon": 75.8,
+    "note": "A humid coastal belt historically linked to Indian Ocean spice trade and a diverse cultural landscape."
+  },
+  {
+    "id": 230,
+    "name": "Coromandel Coast",
+    "state": "Tamil Nadu",
+    "category": "Landscape",
+    "lat": 11.6,
+    "lon": 79.8,
+    "note": "The southeastern coast supported ancient maritime trade and later European trading settlements; receives northeast monsoon rainfall."
+  },
+  {
+    "id": 231,
+    "name": "Kuttanad",
+    "state": "Kerala",
+    "category": "Landscape",
+    "lat": 9.42,
+    "lon": 76.42,
+    "note": "A low-lying backwater agricultural landscape where some paddy fields lie below sea level and rely on water management."
+  },
+  {
+    "id": 232,
+    "name": "Majuli",
+    "state": "Assam",
+    "category": "Landscape",
+    "lat": 26.95,
+    "lon": 94.2,
+    "note": "A large inhabited Brahmaputra river island with Vaishnavite satras; erosion and floods continually reshape it."
+  },
+  {
+    "id": 233,
+    "name": "Rameswaram",
+    "state": "Tamil Nadu",
+    "category": "Landscape",
+    "lat": 9.287,
+    "lon": 79.313,
+    "note": "An island pilgrimage town linked with the Ramanathaswamy Temple and shallow marine geography of the Palk Strait."
+  },
+  {
+    "id": 234,
+    "name": "Kanyakumari",
+    "state": "Tamil Nadu",
+    "category": "Landscape",
+    "lat": 8.078,
+    "lon": 77.542,
+    "note": "The southern tip of mainland India, where coastal currents and pilgrimage traditions meet a prominent geographic landmark."
+  },
+  {
+    "id": 235,
+    "name": "Agatti Island",
+    "state": "Lakshadweep",
+    "category": "Landscape",
+    "lat": 10.857,
+    "lon": 72.193,
+    "note": "A coral island with a shallow lagoon; illustrates reef formation and the vulnerability of low-lying atolls."
+  },
+  {
+    "id": 236,
+    "name": "Bangaram Atoll",
+    "state": "Lakshadweep",
+    "category": "Landscape",
+    "lat": 10.94,
+    "lon": 72.287,
+    "note": "A coral atoll landscape with lagoon and reef habitats sensitive to warming and human disturbance."
+  },
+  {
+    "id": 237,
+    "name": "Swaraj Dweep (Havelock Island)",
+    "state": "Andaman and Nicobar Islands",
+    "category": "Landscape",
+    "lat": 12.01,
+    "lon": 92.98,
+    "note": "A tropical island with forests, beaches and coral habitats, illustrating the ecological diversity of the Andamans."
+  },
+  {
+    "id": 238,
+    "name": "Barren Island",
+    "state": "Andaman and Nicobar Islands",
+    "category": "Landscape",
+    "lat": 12.278,
+    "lon": 93.858,
+    "note": "An active volcanic island in the Andaman Sea associated with subduction-zone geology."
+  },
+  {
+    "id": 239,
+    "name": "Great Nicobar Island",
+    "state": "Andaman and Nicobar Islands",
+    "category": "Landscape",
+    "lat": 7.03,
+    "lon": 93.81,
+    "note": "A tropical island with rainforest, coastal ecosystems and Indigenous communities; subject to seismic and tsunami hazards."
+  },
+  {
+    "id": 240,
+    "name": "Living root bridges, Nongriat",
+    "state": "Meghalaya",
+    "category": "Heritage",
+    "lat": 25.25,
+    "lon": 91.7,
+    "note": "Khasi community engineering uses living fig roots to grow bridges across streams; structures develop over decades."
+  },
+  {
+    "id": 241,
+    "name": "Jog Falls",
+    "state": "Karnataka",
+    "category": "Landscape",
+    "lat": 14.229,
+    "lon": 74.812,
+    "note": "The Sharavathi River drops over an escarpment; the seasonal flow illustrates monsoon hydrology and upstream regulation."
+  },
+  {
+    "id": 242,
+    "name": "Dudhsagar Falls",
+    "state": "Goa",
+    "category": "Landscape",
+    "lat": 15.314,
+    "lon": 74.314,
+    "note": "A waterfall on the Mandovi system descends the Western Ghats escarpment, with a railway crossing in the surrounding landscape."
+  },
+  {
+    "id": 243,
+    "name": "Chitrakote Falls",
+    "state": "Chhattisgarh",
+    "category": "Landscape",
+    "lat": 19.207,
+    "lon": 81.701,
+    "note": "A broad seasonal waterfall on the Indravati River; illustrates monsoon river flow and plateau erosion."
+  },
+  {
+    "id": 244,
+    "name": "Hundru Falls",
+    "state": "Jharkhand",
+    "category": "Landscape",
+    "lat": 23.45,
+    "lon": 85.667,
+    "note": "A waterfall on the Subarnarekha where the river descends the Chota Nagpur Plateau."
+  },
+  {
+    "id": 245,
+    "name": "Athirappilly Falls",
+    "state": "Kerala",
+    "category": "Landscape",
+    "lat": 10.285,
+    "lon": 76.57,
+    "note": "A waterfall on the Chalakudy River surrounded by riparian forests and important wildlife habitat."
+  },
+  {
+    "id": 246,
+    "name": "Rakhigarhi",
+    "state": "Haryana",
+    "category": "Heritage",
+    "lat": 29.284,
+    "lon": 76.115,
+    "note": "A major Harappan settlement with archaeological evidence of urban planning, crafts and ancient burial practices."
+  },
+  {
+    "id": 247,
+    "name": "Pinjore Gardens",
+    "state": "Haryana",
+    "category": "Heritage",
+    "lat": 30.798,
+    "lon": 76.916,
+    "note": "A terraced garden associated with Mughal landscape design in the Himalayan foothills."
+  },
+  {
+    "id": 248,
+    "name": "Harike Wetland",
+    "state": "Punjab",
+    "category": "Lake",
+    "lat": 31.15,
+    "lon": 74.97,
+    "note": "A reservoir and wetland at the confluence of the Beas and Sutlej; important for wintering waterbirds."
+  },
+  {
+    "id": 249,
+    "name": "Sukhna Wildlife Sanctuary",
+    "state": "Chandigarh",
+    "category": "Forest",
+    "lat": 30.77,
+    "lon": 76.83,
+    "note": "Shivalik foothill catchment forest helps protect Sukhna Lake from erosion and supports urban biodiversity."
+  },
+  {
+    "id": 250,
+    "name": "Oussudu (Ousteri) Lake",
+    "state": "Puducherry",
+    "category": "Lake",
+    "lat": 11.96,
+    "lon": 79.74,
+    "note": "A wetland shared with Tamil Nadu that supports waterbirds and illustrates urban and agricultural water management."
+  },
+  {
+    "id": 251,
+    "name": "Vanganga Lake Garden",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "category": "Lake",
+    "lat": 20.33,
+    "lon": 73.025,
+    "note": "A managed lake and garden near Dadra, illustrating urban recreation and local water landscapes."
+  },
+  {
+    "id": 252,
+    "name": "Dadra and Nagar Haveli forests",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "category": "Forest",
+    "lat": 20.19,
+    "lon": 73.11,
+    "note": "A hilly, wooded region near the Western Ghats foothills with tribal cultural landscapes and forest-based livelihoods."
+  },
+  {
+    "id": 253,
+    "name": "Palk Strait",
+    "state": "Tamil Nadu",
+    "category": "Landscape",
+    "lat": 9.65,
+    "lon": 79.65,
+    "note": "A shallow marine passage between India and Sri Lanka; linked to fisheries, coastal ecosystems and historical maritime contact."
+  },
+  {
+    "id": 254,
+    "name": "Sarnath",
+    "state": "Uttar Pradesh",
+    "category": "Heritage",
+    "lat": 25.381,
+    "lon": 83.021,
+    "note": "The site traditionally associated with the Buddha's first sermon preserves stupas, monasteries and the remains of an Ashokan pillar.",
+    "unesco": {
+      "property": "Ancient Buddhist Site of Sarnath",
+      "year": "2026"
+    }
+  },
+  {
+    "id": 255,
+    "name": "Ahmedabad Walled City",
+    "state": "Gujarat",
+    "category": "Heritage",
+    "lat": 23.025,
+    "lon": 72.587,
+    "note": "Founded by Ahmad Shah in 1411, the historic city contains pol neighbourhoods, mosques and an urban tradition of shared courtyards and crafts.",
+    "unesco": {
+      "property": "Historic City of Ahmadabad",
+      "year": "2017"
+    }
+  },
+  {
+    "id": 256,
+    "name": "Santiniketan",
+    "state": "West Bengal",
+    "category": "Heritage",
+    "lat": 23.681,
+    "lon": 87.687,
+    "note": "Rabindranath Tagore developed an educational community here that emphasised art, nature and intercultural learning; Visva-Bharati was founded in 1921.",
+    "unesco": {
+      "property": "Santiniketan",
+      "year": "2023"
+    }
+  },
+  {
+    "id": 257,
+    "name": "Darjeeling Himalayan Railway",
+    "state": "West Bengal",
+    "category": "Heritage",
+    "lat": 27.041,
+    "lon": 88.263,
+    "note": "A narrow-gauge railway opened in the nineteenth century; loops and gradients demonstrate engineering in steep terrain.",
+    "unesco": {
+      "property": "Mountain Railways of India",
+      "year": "1999 / 2005 / 2008"
+    }
+  },
+  {
+    "id": 258,
+    "name": "Nilgiri Mountain Railway",
+    "state": "Tamil Nadu",
+    "category": "Heritage",
+    "lat": 11.341,
+    "lon": 76.795,
+    "note": "The mountain railway linking Mettupalayam and the Nilgiris uses rack-and-pinion technology on steep sections.",
+    "unesco": {
+      "property": "Mountain Railways of India",
+      "year": "1999 / 2005 / 2008"
+    }
+  },
+  {
+    "id": 259,
+    "name": "Kalka-Shimla Railway",
+    "state": "Himachal Pradesh",
+    "category": "Heritage",
+    "lat": 30.967,
+    "lon": 77.109,
+    "note": "Opened in 1903, the railway uses tunnels, bridges and curves to connect the plains to the hill station.",
+    "unesco": {
+      "property": "Mountain Railways of India",
+      "year": "1999 / 2005 / 2008"
+    }
+  },
+  {
+    "id": 260,
+    "name": "Mumbai Art Deco and Victorian Gothic precinct",
+    "state": "Maharashtra",
+    "category": "Heritage",
+    "lat": 18.932,
+    "lon": 72.829,
+    "note": "Buildings around the Oval Maidan show two periods of architectural adaptation: Victorian Gothic public buildings and twentieth-century Art Deco residences.",
+    "unesco": {
+      "property": "Victorian Gothic and Art Deco Ensembles of Mumbai",
+      "year": "2018"
+    }
+  },
+  {
+    "id": 261,
+    "name": "Ranthambore Fort",
+    "state": "Rajasthan",
+    "category": "Heritage",
+    "lat": 26.018,
+    "lon": 76.456,
+    "note": "A hill fort within the forest landscape; its strategic location and layered fortifications reflect regional medieval political history.",
+    "unesco": {
+      "property": "Hill Forts of Rajasthan",
+      "year": "2013"
+    }
+  },
+  {
+    "id": 262,
+    "name": "Kumbhalgarh Fort",
+    "state": "Rajasthan",
+    "category": "Heritage",
+    "lat": 25.152,
+    "lon": 73.588,
+    "note": "A fifteenth-century Mewar fortress in the Aravallis, with extensive walls adapted to the mountain terrain.",
+    "unesco": {
+      "property": "Hill Forts of Rajasthan",
+      "year": "2013"
+    }
+  },
+  {
+    "id": 263,
+    "name": "Gagron Fort",
+    "state": "Rajasthan",
+    "category": "Heritage",
+    "lat": 24.628,
+    "lon": 76.187,
+    "note": "A fortified site near the confluence of the Ahu and Kali Sindh rivers; its river setting contributed to its defences.",
+    "unesco": {
+      "property": "Hill Forts of Rajasthan",
+      "year": "2013"
+    }
+  },
+  {
+    "id": 264,
+    "name": "Shivneri Fort",
+    "state": "Maharashtra",
+    "category": "Heritage",
+    "lat": 19.208,
+    "lon": 73.858,
+    "note": "A hill fort associated with the birth of Shivaji in 1630; its water systems and ramparts illustrate Deccan fort architecture.",
+    "unesco": {
+      "property": "Maratha Military Landscapes of India",
+      "year": "2025"
+    }
+  },
+  {
+    "id": 265,
+    "name": "Gingee Fort",
+    "state": "Tamil Nadu",
+    "category": "Heritage",
+    "lat": 12.25,
+    "lon": 79.418,
+    "note": "A fortified complex across rocky hills, held by several powers including the Marathas; illustrates strategic military adaptation.",
+    "unesco": {
+      "property": "Maratha Military Landscapes of India",
+      "year": "2025"
+    }
+  },
+  {
+    "id": 266,
+    "name": "Eravikulam (Western Ghats component)",
+    "state": "Kerala",
+    "category": "Mountain",
+    "lat": 10.202,
+    "lon": 77.038,
+    "note": "The Western Ghats heritage property comprises multiple protected areas across the mountain chain; this representative locality is in the Anamalai landscape.",
+    "unesco": {
+      "property": "Western Ghats",
+      "year": "2012"
+    }
+  },
+  {
+    "id": 267,
+    "name": "Varanasi",
+    "state": "Uttar Pradesh",
+    "category": "City",
+    "lat": 25.317,
+    "lon": 82.973,
+    "note": "A historic city on the Ganga with long-standing traditions of pilgrimage, learning, textiles and music."
+  },
+  {
+    "id": 268,
+    "name": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "category": "City",
+    "lat": 25.435,
+    "lon": 81.846,
+    "note": "The Ganga-Yamuna confluence is a major pilgrimage landscape associated with the Kumbh Mela and the city's administrative history."
+  },
+  {
+    "id": 269,
+    "name": "Guwahati",
+    "state": "Assam",
+    "category": "City",
+    "lat": 26.144,
+    "lon": 91.736,
+    "note": "A Brahmaputra riverside city and regional transport hub, associated with the Kamakhya temple and Assam's history."
+  },
+  {
+    "id": 270,
+    "name": "Kochi",
+    "state": "Kerala",
+    "category": "City",
+    "lat": 9.966,
+    "lon": 76.242,
+    "note": "A major spice-trading port where Jewish, Arab, European and local traditions shaped the historic harbour landscape."
+  },
+  {
+    "id": 271,
+    "name": "Mangaluru",
+    "state": "Karnataka",
+    "category": "City",
+    "lat": 12.914,
+    "lon": 74.856,
+    "note": "A coastal port near the Netravati and Gurupura rivers, associated with maritime trade and Tulu cultural traditions."
+  },
+  {
+    "id": 272,
+    "name": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "category": "City",
+    "lat": 17.687,
+    "lon": 83.218,
+    "note": "A natural harbour on the Bay of Bengal and major industrial and maritime centre near the Eastern Ghats."
+  },
+  {
+    "id": 273,
+    "name": "Madurai",
+    "state": "Tamil Nadu",
+    "category": "City",
+    "lat": 9.925,
+    "lon": 78.12,
+    "note": "An ancient Tamil urban centre associated with Pandya history, literary traditions and the Meenakshi temple."
+  },
+  {
+    "id": 274,
+    "name": "Pune",
+    "state": "Maharashtra",
+    "category": "City",
+    "lat": 18.52,
+    "lon": 73.857,
+    "note": "A centre of Maratha political history and later education, industry and social reform."
+  },
+  {
+    "id": 275,
+    "name": "Surat",
+    "state": "Gujarat",
+    "category": "City",
+    "lat": 21.17,
+    "lon": 72.831,
+    "note": "A major Mughal-era port connected to Indian Ocean trade; now prominent in textiles and diamond processing."
+  },
+  {
+    "id": 276,
+    "name": "Indore",
+    "state": "Madhya Pradesh",
+    "category": "City",
+    "lat": 22.72,
+    "lon": 75.857,
+    "note": "A Malwa commercial city associated with the Holkar dynasty and regional trading networks."
+  },
+  {
+    "id": 277,
+    "name": "Jodhpur",
+    "state": "Rajasthan",
+    "category": "City",
+    "lat": 26.238,
+    "lon": 73.024,
+    "note": "A historic Marwar capital beneath Mehrangarh Fort, linking desert trade with Rajput court culture."
+  },
+  {
+    "id": 278,
+    "name": "Udaipur",
+    "state": "Rajasthan",
+    "category": "City",
+    "lat": 24.585,
+    "lon": 73.713,
+    "note": "Founded in the sixteenth century as a Mewar capital; its artificial lakes and palaces illustrate urban water management."
+  },
+  {
+    "id": 279,
+    "name": "Siliguri",
+    "state": "West Bengal",
+    "category": "City",
+    "lat": 26.727,
+    "lon": 88.396,
+    "note": "A transport junction in the Himalayan foothills connecting northeastern India, the plains and mountain trade routes."
+  },
+  {
+    "id": 280,
+    "name": "Jamshedpur",
+    "state": "Jharkhand",
+    "category": "City",
+    "lat": 22.804,
+    "lon": 86.202,
+    "note": "An industrial city developed around the Tata steelworks; illustrates mineral-based industrialisation and planned worker settlements."
+  },
+  {
+    "id": 281,
+    "name": "Aihole",
+    "state": "Karnataka",
+    "category": "Heritage",
+    "lat": 16.019,
+    "lon": 75.881,
+    "note": "Early Chalukya temple groups document experimentation with temple plans and stone construction in the Deccan."
+  },
+  {
+    "id": 282,
+    "name": "Shravanabelagola",
+    "state": "Karnataka",
+    "category": "Heritage",
+    "lat": 12.857,
+    "lon": 76.489,
+    "note": "A major Jain pilgrimage centre with the monumental Gommateshwara statue installed in the tenth century."
+  },
+  {
+    "id": 283,
+    "name": "Bishnupur",
+    "state": "West Bengal",
+    "category": "Heritage",
+    "lat": 23.075,
+    "lon": 87.319,
+    "note": "Terracotta temples built under the Malla rulers illustrate regional brick architecture, devotional art and craft traditions."
+  },
+  {
+    "id": 284,
+    "name": "Mandu",
+    "state": "Madhya Pradesh",
+    "category": "Heritage",
+    "lat": 22.35,
+    "lon": 75.39,
+    "note": "A fortified plateau city with monuments from the Malwa Sultanate, including palaces and sophisticated water systems."
+  },
+  {
+    "id": 285,
+    "name": "Mattancherry Palace",
+    "state": "Kerala",
+    "category": "Heritage",
+    "lat": 9.958,
+    "lon": 76.259,
+    "note": "A palace built by the Portuguese and later renovated under Dutch influence; known for Kerala murals and royal history."
+  },
+  {
+    "id": 286,
+    "name": "Bekal Fort",
+    "state": "Kerala",
+    "category": "Heritage",
+    "lat": 12.392,
+    "lon": 75.034,
+    "note": "A coastal fortress on a rocky headland illustrating military control of the Malabar maritime landscape."
+  },
+  {
+    "id": 287,
+    "name": "Ranakpur Jain Temple",
+    "state": "Rajasthan",
+    "category": "Heritage",
+    "lat": 25.116,
+    "lon": 73.47,
+    "note": "A fifteenth-century marble temple complex noted for carved pillars and Jain religious architecture."
+  },
+  {
+    "id": 288,
+    "name": "Nathula Pass",
+    "state": "Sikkim",
+    "category": "Mountain",
+    "lat": 27.386,
+    "lon": 88.831,
+    "note": "A high mountain pass on the India-China frontier, historically linked to trans-Himalayan trade routes."
+  },
+  {
+    "id": 289,
+    "name": "Palakkad Gap",
+    "state": "Kerala",
+    "category": "Valley",
+    "lat": 10.8,
+    "lon": 76.7,
+    "note": "A low break in the Western Ghats connecting Kerala and Tamil Nadu; influences transport, wind and rainfall patterns."
+  },
+  {
+    "id": 290,
+    "name": "Mawsynram",
+    "state": "Meghalaya",
+    "category": "Landscape",
+    "lat": 25.297,
+    "lon": 91.583,
+    "note": "A Khasi Hills locality famous for very high monsoon rainfall caused by moist air rising over the escarpment."
+  },
+  {
+    "id": 291,
+    "name": "Murlen National Park",
+    "state": "Mizoram",
+    "category": "Forest",
+    "lat": 23.647,
+    "lon": 93.285,
+    "note": "Dense hill forests in eastern Mizoram conserve diverse plants and wildlife within the Indo-Burma biodiversity region."
+  },
+  {
+    "id": 292,
+    "name": "Phawngpui (Blue Mountain)",
+    "state": "Mizoram",
+    "category": "Mountain",
+    "lat": 22.635,
+    "lon": 93.04,
+    "note": "Mizoram's highest peak and surrounding montane landscape support distinctive plants and cultural traditions."
+  },
+  {
+    "id": 293,
+    "name": "Tropic of Cancer (Bhopal vicinity)",
+    "state": "Madhya Pradesh",
+    "category": "Landscape",
+    "lat": 23.437,
+    "lon": 77.4,
+    "note": "The latitude near 23.44 degrees north is the northernmost latitude where the Sun can be directly overhead; it crosses central India."
+  }
+]
