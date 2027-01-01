@@ -1,0 +1,19 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+import json, sys
+url=sys.argv[1] if len(sys.argv)>1 else 'http://127.0.0.1:8765/'
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox']); c=b.new_context(viewport={'width':1440,'height':1000},accept_downloads=True); page=c.new_page(); errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+ page.goto(url);page.wait_for_function("document.querySelector('#count').textContent.includes('293')");print('PASS initial 293 records')
+ page.screenshot(path='/mnt/data/Bharat-Atlas-preview.png',full_page=False)
+ page.locator('#search').fill('Hampi');page.wait_for_function("document.querySelector('#count').textContent.startsWith('1 ')");page.locator('#results button').first.click();assert 'Hampi' in page.locator('#detail').inner_text();print('PASS search and detail')
+ page.locator('#saveplace').click();assert 'Saved' in page.locator('#saveplace').inner_text();print('PASS bookmark')
+ page.locator('#nav button').nth(1).click();page.locator('#eraSlider').fill('4');page.locator('#applyEra').click();assert 'Vijayanagara' in page.locator('#eraName').inner_text();page.locator('#startTour').click();assert page.locator('#tourSteps button').count()>0;print('PASS history and tour')
+ page.locator('#nav button').nth(2).click();page.locator('#quizStart').click();page.locator('[data-ans]').first.click();assert page.locator('#feedback').inner_text();page.locator('#flashStart').click();page.locator('#flip').click();page.locator('#known').click();page.locator('#blankExam').click();assert page.locator('#world .marker').count()==4;page.locator('#world .marker').first.dispatch_event('click');assert page.locator('#count').inner_text().startswith('293');print('PASS quiz, flashcard and blank exam')
+ page.locator('#nav button').nth(3).click();page.locator('#importlayer').click();page.locator('#layerName').fill('Test polygon');page.locator('#layerSource').fill('Synthetic test');page.locator('#layerLicense').fill('Test only');page.locator('#layerDate').fill('2027-01-01');data={'type':'FeatureCollection','features':[{'type':'Feature','properties':{'name':'Test only'},'geometry':{'type':'Polygon','coordinates':[[[75,15],[76,15],[76,16],[75,15]]]}}]};page.locator('#layerFile').set_input_files({'name':'test.geojson','mimeType':'application/json','buffer':json.dumps(data).encode()});page.locator('#layerform button').click();page.wait_for_function("document.querySelector('#mapstatus').textContent.includes('Imported')");print('PASS geometry import')
+ with page.expect_download() as d: page.locator('#exportG').click()
+ assert d.value.suggested_filename.endswith('.geojson');print('PASS export')
+ page.locator('#nav button').nth(4).click();page.locator('#ask').fill('rivers in Karnataka');page.locator('#askLocal').click();assert 'Atlas #' in page.locator('#answer').inner_text();print('PASS local assistant')
+ page.locator('#nav button').nth(5).click();page.locator('#validateStarter').click();assert '293' in page.locator('#validationResult').inner_text();page.locator('#submitPlace').click();page.locator('#pn').fill('Synthetic test location');page.locator('#plat').fill('12');page.locator('#plon').fill('76');page.locator('#pnote').fill('Test note');page.locator('#psource').fill('Test fixture');page.locator('#plic').fill('Test only');page.locator('#proposalForm button').click();page.locator('button[id^=approve-]').click();assert 'approved' in page.locator('#proposalList').inner_text();print('PASS local proposal and approval')
+ page.evaluate('navigator.serviceWorker.ready');page.wait_for_function('navigator.serviceWorker.controller !== null');c.set_offline(True);page.reload();page.wait_for_function("document.querySelector('#count').textContent.includes('294')");print('PASS offline reload and persisted local approval')
+ assert not errors,errors;print('PASS no page errors');b.close()
